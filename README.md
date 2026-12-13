@@ -9,7 +9,7 @@
 
 <p>
   <a href="https://www.linkedin.com/in/basil-alotaibi-018414362/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" /></a>
-  <a href="mailto:abasilotp@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=flat-square&logo=gmail&logoColor=white" /></a>
+  <a href="mailto:basildsotp@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=flat-square&logo=gmail&logoColor=white" /></a>
   <img src="https://img.shields.io/badge/Makkah,_Saudi_Arabia-0f172a?style=flat-square&logo=googlemaps&logoColor=22D3EE" />
   <img src="https://komarev.com/ghpvc/?username=RVV0L&style=flat-square&color=06b6d4&label=Profile+Views" />
 </p>
